@@ -1,0 +1,1900 @@
+('C:\\Users\\promb\\Desktop\\energylink3 - '
+ 'mobilapp\\energylink-server\\build\\EnergyLinkServer\\EnergyLinkServer.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\build\\EnergyLinkServer\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\build\\EnergyLinkServer\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\build\\EnergyLinkServer\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\build\\EnergyLinkServer\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\build\\EnergyLinkServer\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\build\\EnergyLinkServer\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_cryptography_openssl',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\_pyinstaller_hooks_contrib\\rthooks\\pyi_rth_cryptography_openssl.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('pyi_rth_setuptools',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_setuptools.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgres',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgres.py',
+   'PYSOURCE'),
+  ('main',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\main.py',
+   'PYSOURCE'),
+  ('python39.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\python39.dll',
+   'BINARY'),
+  ('numpy\\.libs\\libopenblas64__v0.3.21-gcc_10_3_0.dll',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\.libs\\libopenblas64__v0.3.21-gcc_10_3_0.dll',
+   'BINARY'),
+  ('select.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\select.pyd',
+   'EXTENSION'),
+  ('_lzma.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_lzma.pyd',
+   'EXTENSION'),
+  ('_bz2.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_bz2.pyd',
+   'EXTENSION'),
+  ('unicodedata.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\unicodedata.pyd',
+   'EXTENSION'),
+  ('_socket.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_socket.pyd',
+   'EXTENSION'),
+  ('_decimal.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_decimal.pyd',
+   'EXTENSION'),
+  ('_hashlib.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_hashlib.pyd',
+   'EXTENSION'),
+  ('_ctypes.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_ctypes.pyd',
+   'EXTENSION'),
+  ('_uuid.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_uuid.pyd',
+   'EXTENSION'),
+  ('_ssl.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_ssl.pyd',
+   'EXTENSION'),
+  ('pyexpat.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\pyexpat.pyd',
+   'EXTENSION'),
+  ('_queue.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_queue.pyd',
+   'EXTENSION'),
+  ('_multiprocessing.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_multiprocessing.pyd',
+   'EXTENSION'),
+  ('_cffi_backend.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\_cffi_backend.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('cryptography\\hazmat\\bindings\\_rust.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\cryptography\\hazmat\\bindings\\_rust.pyd',
+   'EXTENSION'),
+  ('bcrypt\\_bcrypt.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\bcrypt\\_bcrypt.pyd',
+   'EXTENSION'),
+  ('_overlapped.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_overlapped.pyd',
+   'EXTENSION'),
+  ('_asyncio.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_asyncio.pyd',
+   'EXTENSION'),
+  ('PIL\\_imagingft.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PIL\\_imagingft.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_webp.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PIL\\_webp.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imagingtk.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PIL\\_imagingtk.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imagingcms.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PIL\\_imagingcms.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\core\\_multiarray_tests.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\core\\_multiarray_tests.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('psutil\\_psutil_windows.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\psutil\\_psutil_windows.pyd',
+   'EXTENSION'),
+  ('numpy\\core\\_multiarray_umath.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\core\\_multiarray_umath.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\linalg\\lapack_lite.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\linalg\\lapack_lite.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\mtrand.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\random\\mtrand.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_sfc64.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\random\\_sfc64.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_philox.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\random\\_philox.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_pcg64.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\random\\_pcg64.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_mt19937.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\random\\_mt19937.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\bit_generator.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\random\\bit_generator.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_generator.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\random\\_generator.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_bounded_integers.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\random\\_bounded_integers.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_common.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\random\\_common.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\fft\\_pocketfft_internal.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\fft\\_pocketfft_internal.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\linalg\\_umath_linalg.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\numpy\\linalg\\_umath_linalg.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('PIL\\_imaging.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\PIL\\_imaging.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('pydantic_core\\_pydantic_core.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\pydantic_core\\_pydantic_core.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('_sqlite3.pyd',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\_sqlite3.pyd',
+   'EXTENSION'),
+  ('watchfiles\\_rust_notify.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\watchfiles\\_rust_notify.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('websockets\\speedups.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\websockets\\speedups.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('markupsafe\\_speedups.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\markupsafe\\_speedups.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('httptools\\parser\\url_parser.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\httptools\\parser\\url_parser.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('httptools\\parser\\parser.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\httptools\\parser\\parser.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('yaml\\_yaml.cp39-win_amd64.pyd',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\yaml\\_yaml.cp39-win_amd64.pyd',
+   'EXTENSION'),
+  ('api-ms-win-crt-stdio-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-stdio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-conio-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-conio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-process-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-process-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-time-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-time-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-filesystem-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-filesystem-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-runtime-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-runtime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-heap-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-string-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-convert-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-convert-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-locale-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-locale-l1-1-0.dll',
+   'BINARY'),
+  ('VCRUNTIME140.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\VCRUNTIME140.dll',
+   'BINARY'),
+  ('api-ms-win-crt-math-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-math-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-environment-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-environment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-utility-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-utility-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-private-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-crt-private-l1-1-0.dll',
+   'BINARY'),
+  ('libcrypto-1_1.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\libcrypto-1_1.dll',
+   'BINARY'),
+  ('libffi-7.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\libffi-7.dll',
+   'BINARY'),
+  ('libssl-1_1.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\libssl-1_1.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-2-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-synch-l1-2-0.dll',
+   'BINARY'),
+  ('python3.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\python3.dll',
+   'BINARY'),
+  ('sqlite3.dll',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\DLLs\\sqlite3.dll',
+   'BINARY'),
+  ('ucrtbase.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\ucrtbase.dll',
+   'BINARY'),
+  ('api-ms-win-core-namedpipe-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-namedpipe-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-localization-l1-2-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-localization-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-1.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-processthreads-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-interlocked-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-interlocked-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-string-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-memory-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-memory-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-sysinfo-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-2-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-file-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-kernel32-legacy-l1-1-1.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-kernel32-legacy-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-heap-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-datetime-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-datetime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-synch-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-timezone-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-timezone-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-2-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-sysinfo-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-fibers-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-fibers-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-file-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-processthreads-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-util-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-util-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-errorhandling-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-errorhandling-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-profile-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-profile-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-libraryloader-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-libraryloader-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-debug-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-debug-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l2-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-file-l2-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-fibers-l1-1-1.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-fibers-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-console-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-console-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-handle-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-handle-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processenvironment-l1-1-0.dll',
+   'C:\\Program Files\\Eclipse '
+   'Adoptium\\jre-8.0.442.6-hotspot\\bin\\api-ms-win-core-processenvironment-l1-1-0.dll',
+   'BINARY'),
+  ('data\\data\\event_rules.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\data\\data\\event_rules.json',
+   'DATA'),
+  ('data\\data\\user_preferences.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\data\\data\\user_preferences.json',
+   'DATA'),
+  ('data\\event_rules.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\data\\event_rules.json',
+   'DATA'),
+  ('data\\user_preferences.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\data\\user_preferences.json',
+   'DATA'),
+  ('dist-admin\\assets\\index-C-mTWFAL.js',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\admin-panel\\dist\\assets\\index-C-mTWFAL.js',
+   'DATA'),
+  ('dist-admin\\assets\\index-DidFSu63.css',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\admin-panel\\dist\\assets\\index-DidFSu63.css',
+   'DATA'),
+  ('dist-admin\\assets\\vendor-BvHLk-Fy.js',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\admin-panel\\dist\\assets\\vendor-BvHLk-Fy.js',
+   'DATA'),
+  ('dist-admin\\index.html',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\admin-panel\\dist\\index.html',
+   'DATA'),
+  ('projects\\-\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\-\\Project.json',
+   'DATA'),
+  ('projects\\-\\data\\2026\\backups\\backup_full_20260309_132135.sqlite3.gz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\-\\data\\2026\\backups\\backup_full_20260309_132135.sqlite3.gz',
+   'DATA'),
+  ('projects\\-\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\-\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\-\\data\\backup\\audit.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\-\\data\\backup\\audit.db',
+   'DATA'),
+  ('projects\\-\\data\\backup\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\-\\data\\backup\\energy_state.db',
+   'DATA'),
+  ('projects\\-\\users.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\-\\users.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\Project.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\2026\\2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\2026\\2026_03.db',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_150030.sqlite3.gz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_150030.sqlite3.gz',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_150517.sqlite3.gz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_150517.sqlite3.gz',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_151208.sqlite3.gz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_151208.sqlite3.gz',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_153825.sqlite3.gz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_153825.sqlite3.gz',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_153921.sqlite3.gz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_153921.sqlite3.gz',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_172408.sqlite3.gz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_172408.sqlite3.gz',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_172711.sqlite3.gz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260319_172711.sqlite3.gz',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260320_081817.sqlite3.gz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\2026\\backups\\backup_full_20260320_081817.sqlite3.gz',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\audit.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\audit.db',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\billing.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\billing.db',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\drawings_12.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_12.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\drawings_14.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_14.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\drawings_42.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_42.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\drawings_6.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_6.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\drawings_qe.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_qe.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\drawings_หก.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_หก.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\markers_12.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\markers_12.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\markers_14.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\markers_14.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\markers_42.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\markers_42.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\markers_6.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\markers_6.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\markers_หก.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\markers_หก.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\pages.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\pages.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_.5.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_.5.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_01-1024x566.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_01-1024x566.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_12.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_12.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_14.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_14.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_42.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_42.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_56.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_56.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_6.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_6.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_7.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_7.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_a7d716eb-3c73-4ab2-9ca2-4ddca10d27a9.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_a7d716eb-3c73-4ab2-9ca2-4ddca10d27a9.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_bf01f3efc10adf495640456be8dc61f3.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_bf01f3efc10adf495640456be8dc61f3.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-2.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-2.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-3.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-3.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-4.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-4.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-5.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-5.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_ss.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_ss.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_y1849451-01-2.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_y1849451-01-2.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_y1849451-01.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_y1849451-01.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_วส.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_วส.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_หก.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_หก.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_หดหด.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_หดหด.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\uploads\\01-1024x566.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\01-1024x566.png',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\uploads\\Y1849450-01.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\Y1849450-01.jpg',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\uploads\\a7d716eb-3c73-4ab2-9ca2-4ddca10d27a9.webp',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\a7d716eb-3c73-4ab2-9ca2-4ddca10d27a9.webp',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\uploads\\bf01f3efc10adf495640456be8dc61f3.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\bf01f3efc10adf495640456be8dc61f3.jpg',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\uploads\\socomec-multis-m-18-digital-multifunction-power-meter-500x500.webp',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\socomec-multis-m-18-digital-multifunction-power-meter-500x500.webp',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\uploads\\ss.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\ss.jpg',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\uploads\\unnamed.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\unnamed.jpg',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\uploads\\y1849451-01-2.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\y1849451-01-2.jpg',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\photoview\\uploads\\หก.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\หก.jpg',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\data\\project_data.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\data\\project_data.db',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\sales.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\sales.json',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\templates report\\billing_summary.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\templates '
+   'report\\billing_summary.xlsx',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\templates report\\converter_group.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\templates '
+   'report\\converter_group.xlsx',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\templates report\\daily_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\templates '
+   'report\\daily_all.xlsx',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\templates report\\device_single.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\templates '
+   'report\\device_single.xlsx',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\templates report\\monthly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\templates '
+   'report\\monthly_all.xlsx',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\templates report\\usage_report.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\templates '
+   'report\\usage_report.xlsx',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\templates report\\yearly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\templates '
+   'report\\yearly_all.xlsx',
+   'DATA'),
+  ('projects\\CPRAM-639ec8\\users.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\CPRAM-639ec8\\users.json',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\ConfigDevice.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\ConfigDevice.json',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\Project.json',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\alert\\alert_logs.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\alert\\alert_logs.json',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\alert\\device_status.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\alert\\device_status.json',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\2025_12.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\2025_12.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\2025_12_readable.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\2025_12_readable.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\2026\\2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\2026\\2026_01.db',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\2026\\2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\2026\\2026_02.db',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\2026\\2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\2026\\2026_03.db',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\2026\\billing_2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\2026\\billing_2026_01.db',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\2026\\billing_2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\2026\\billing_2026_02.db',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\2026_01.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\2026_01.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\2026_01_readable.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\2026_01_readable.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\billing.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\billing.db',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\photoview\\drawings_qe.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\photoview\\drawings_qe.json',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\photoview\\markers_qe.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\photoview\\markers_qe.json',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\photoview\\pages.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\photoview\\pages.json',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\photoview\\styles\\style_qe.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\photoview\\styles\\style_qe.json',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\photoview\\uploads\\bd7aa5a37d7fe23cfca1cb3c4eafaa97.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\photoview\\uploads\\bd7aa5a37d7fe23cfca1cb3c4eafaa97.jpg',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\data\\project_data.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\data\\project_data.db',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\templates report\\billing_summary.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\templates '
+   'report\\billing_summary.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\templates report\\converter_group.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\templates '
+   'report\\converter_group.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\templates report\\daily_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\templates '
+   'report\\daily_all.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\templates report\\device_single.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\templates '
+   'report\\device_single.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\templates report\\monthly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\templates '
+   'report\\monthly_all.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\templates report\\usage_report.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\templates '
+   'report\\usage_report.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\templates report\\yearly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\templates '
+   'report\\yearly_all.xlsx',
+   'DATA'),
+  ('projects\\QWER-d87c6c\\users.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\QWER-d87c6c\\users.json',
+   'DATA'),
+  ('projects\\TEST_PROJECT\\ConfigDevice.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_PROJECT\\ConfigDevice.json',
+   'DATA'),
+  ('projects\\TEST_PROJECT\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_PROJECT\\Project.json',
+   'DATA'),
+  ('projects\\TEST_PROJECT\\data\\2026\\billing_2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_PROJECT\\data\\2026\\billing_2026_01.db',
+   'DATA'),
+  ('projects\\TEST_PROJECT\\data\\2026\\billing_2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_PROJECT\\data\\2026\\billing_2026_02.db',
+   'DATA'),
+  ('projects\\TEST_PROJECT\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_PROJECT\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\TEST_PROJECT\\data\\energy_log.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_PROJECT\\data\\energy_log.db',
+   'DATA'),
+  ('projects\\TEST_PROJECT\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_PROJECT\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_01.db',
+   'DATA'),
+  ('projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_02.db',
+   'DATA'),
+  ('projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\TEST_SQL_MIGRATION\\data\\energy_log.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_SQL_MIGRATION\\data\\energy_log.db',
+   'DATA'),
+  ('projects\\TEST_SQL_MIGRATION\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\TEST_SQL_MIGRATION\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\d-218559\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\d-218559\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\d-218559\\data\\audit.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\d-218559\\data\\audit.db',
+   'DATA'),
+  ('projects\\d-218559\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\d-218559\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\null\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\null\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\null\\data\\audit.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\null\\data\\audit.db',
+   'DATA'),
+  ('projects\\null\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\null\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\projects\\-\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\-\\Project.json',
+   'DATA'),
+  ('projects\\projects\\-\\data\\2026\\backups\\backup_full_20260309_132135.sqlite3.gz',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\-\\data\\2026\\backups\\backup_full_20260309_132135.sqlite3.gz',
+   'DATA'),
+  ('projects\\projects\\-\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\-\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\projects\\-\\data\\audit.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\-\\data\\audit.db',
+   'DATA'),
+  ('projects\\projects\\-\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\-\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\projects\\-\\users.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\-\\users.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\Project.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\2026\\2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\2026\\2026_03.db',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\audit.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\audit.db',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\billing.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\billing.db',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_12.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_12.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_14.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_14.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_42.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_42.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_6.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_6.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_qe.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_qe.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_หก.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\drawings_หก.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\markers_12.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\markers_12.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\markers_14.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\markers_14.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\markers_42.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\markers_42.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\markers_6.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\markers_6.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\markers_หก.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\markers_หก.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\pages.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\pages.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_.5.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_.5.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_01-1024x566.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_01-1024x566.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_12.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_12.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_14.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_14.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_42.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_42.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_56.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_56.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_6.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_6.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_7.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_7.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_a7d716eb-3c73-4ab2-9ca2-4ddca10d27a9.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_a7d716eb-3c73-4ab2-9ca2-4ddca10d27a9.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_bf01f3efc10adf495640456be8dc61f3.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_bf01f3efc10adf495640456be8dc61f3.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-2.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-2.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-3.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-3.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-4.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-4.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-5.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf-5.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_sf.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_ss.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_ss.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_y1849451-01-2.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_y1849451-01-2.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_y1849451-01.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_y1849451-01.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_วส.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_วส.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_หก.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_หก.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_หดหด.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\styles\\style_หดหด.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\01-1024x566.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\01-1024x566.png',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\Y1849450-01.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\Y1849450-01.jpg',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\a7d716eb-3c73-4ab2-9ca2-4ddca10d27a9.webp',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\a7d716eb-3c73-4ab2-9ca2-4ddca10d27a9.webp',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\bf01f3efc10adf495640456be8dc61f3.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\bf01f3efc10adf495640456be8dc61f3.jpg',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\socomec-multis-m-18-digital-multifunction-power-meter-500x500.webp',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\socomec-multis-m-18-digital-multifunction-power-meter-500x500.webp',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\ss.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\ss.jpg',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\unnamed.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\unnamed.jpg',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\y1849451-01-2.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\y1849451-01-2.jpg',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\หก.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\photoview\\uploads\\หก.jpg',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\data\\project_data.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\data\\project_data.db',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\sales.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\sales.json',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\templates report\\billing_summary.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\templates '
+   'report\\billing_summary.xlsx',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\templates report\\converter_group.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\templates '
+   'report\\converter_group.xlsx',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\templates report\\daily_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\templates '
+   'report\\daily_all.xlsx',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\templates report\\device_single.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\templates '
+   'report\\device_single.xlsx',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\templates report\\monthly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\templates '
+   'report\\monthly_all.xlsx',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\templates report\\usage_report.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\templates '
+   'report\\usage_report.xlsx',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\templates report\\yearly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\templates '
+   'report\\yearly_all.xlsx',
+   'DATA'),
+  ('projects\\projects\\CPRAM-639ec8\\users.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\CPRAM-639ec8\\users.json',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\ConfigDevice.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\ConfigDevice.json',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\Project.json',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\alert\\alert_logs.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\alert\\alert_logs.json',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\alert\\device_status.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\alert\\device_status.json',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\2025_12.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\2025_12.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\2025_12_readable.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\2025_12_readable.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\2026\\2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\2026\\2026_01.db',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\2026\\2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\2026\\2026_02.db',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\2026\\2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\2026\\2026_03.db',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\2026\\billing_2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\2026\\billing_2026_01.db',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\2026\\billing_2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\2026\\billing_2026_02.db',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\2026_01.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\2026_01.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\2026_01_readable.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\2026_01_readable.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\billing.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\billing.db',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\photoview\\drawings_qe.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\photoview\\drawings_qe.json',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\photoview\\markers_qe.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\photoview\\markers_qe.json',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\photoview\\pages.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\photoview\\pages.json',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\photoview\\styles\\style_qe.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\photoview\\styles\\style_qe.json',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\photoview\\uploads\\bd7aa5a37d7fe23cfca1cb3c4eafaa97.jpg',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\photoview\\uploads\\bd7aa5a37d7fe23cfca1cb3c4eafaa97.jpg',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\data\\project_data.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\data\\project_data.db',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\templates report\\billing_summary.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\templates '
+   'report\\billing_summary.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\templates report\\converter_group.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\templates '
+   'report\\converter_group.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\templates report\\daily_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\templates '
+   'report\\daily_all.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\templates report\\device_single.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\templates '
+   'report\\device_single.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\templates report\\monthly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\templates '
+   'report\\monthly_all.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\templates report\\usage_report.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\templates '
+   'report\\usage_report.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\templates report\\yearly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\templates '
+   'report\\yearly_all.xlsx',
+   'DATA'),
+  ('projects\\projects\\QWER-d87c6c\\users.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\QWER-d87c6c\\users.json',
+   'DATA'),
+  ('projects\\projects\\TEST_PROJECT\\ConfigDevice.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_PROJECT\\ConfigDevice.json',
+   'DATA'),
+  ('projects\\projects\\TEST_PROJECT\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_PROJECT\\Project.json',
+   'DATA'),
+  ('projects\\projects\\TEST_PROJECT\\data\\2026\\billing_2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_PROJECT\\data\\2026\\billing_2026_01.db',
+   'DATA'),
+  ('projects\\projects\\TEST_PROJECT\\data\\2026\\billing_2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_PROJECT\\data\\2026\\billing_2026_02.db',
+   'DATA'),
+  ('projects\\projects\\TEST_PROJECT\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_PROJECT\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\projects\\TEST_PROJECT\\data\\energy_log.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_PROJECT\\data\\energy_log.db',
+   'DATA'),
+  ('projects\\projects\\TEST_PROJECT\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_PROJECT\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_01.db',
+   'DATA'),
+  ('projects\\projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_02.db',
+   'DATA'),
+  ('projects\\projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_SQL_MIGRATION\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\projects\\TEST_SQL_MIGRATION\\data\\energy_log.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_SQL_MIGRATION\\data\\energy_log.db',
+   'DATA'),
+  ('projects\\projects\\TEST_SQL_MIGRATION\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\TEST_SQL_MIGRATION\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\projects\\d-218559\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\d-218559\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\projects\\d-218559\\data\\audit.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\d-218559\\data\\audit.db',
+   'DATA'),
+  ('projects\\projects\\d-218559\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\d-218559\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\projects\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\projects\\null\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\null\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\projects\\null\\data\\audit.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\null\\data\\audit.db',
+   'DATA'),
+  ('projects\\projects\\null\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\null\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\projects\\users.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\users.json',
+   'DATA'),
+  ('projects\\projects\\ห-d64f05\\ConfigDevice.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\ห-d64f05\\ConfigDevice.json',
+   'DATA'),
+  ('projects\\projects\\ห-d64f05\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\ห-d64f05\\Project.json',
+   'DATA'),
+  ('projects\\projects\\ห-d64f05\\data\\2026\\billing_2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\ห-d64f05\\data\\2026\\billing_2026_01.db',
+   'DATA'),
+  ('projects\\projects\\ห-d64f05\\data\\2026\\billing_2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\ห-d64f05\\data\\2026\\billing_2026_02.db',
+   'DATA'),
+  ('projects\\projects\\ห-d64f05\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\ห-d64f05\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\projects\\ห-d64f05\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\ห-d64f05\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\projects\\ห-d64f05\\users.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\ห-d64f05\\users.json',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\ConfigDevice.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\ConfigDevice.json',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\Project.json',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\alert\\alert_logs.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\alert\\alert_logs.json',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\alert\\device_status.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\alert\\device_status.json',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2025_12.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2025_12.xlsx',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_01.db',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_02.db',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2026_01.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2026_01.xlsx',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2026_01_readable.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\data\\2026_01_readable.xlsx',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\data\\billing.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\data\\billing.db',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\billing_summary.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\billing_summary.xlsx',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\converter_group.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\converter_group.xlsx',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\templates report\\daily_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\daily_all.xlsx',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\templates report\\device_single.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\device_single.xlsx',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\templates report\\monthly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\monthly_all.xlsx',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\templates report\\usage_report.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\usage_report.xlsx',
+   'DATA'),
+  ('projects\\projects\\โรงพยาบาล-b7f5ce\\templates report\\yearly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\yearly_all.xlsx',
+   'DATA'),
+  ('projects\\users.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\users.json',
+   'DATA'),
+  ('projects\\ห-d64f05\\ConfigDevice.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\ห-d64f05\\ConfigDevice.json',
+   'DATA'),
+  ('projects\\ห-d64f05\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\ห-d64f05\\Project.json',
+   'DATA'),
+  ('projects\\ห-d64f05\\data\\2026\\billing_2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\ห-d64f05\\data\\2026\\billing_2026_01.db',
+   'DATA'),
+  ('projects\\ห-d64f05\\data\\2026\\billing_2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\ห-d64f05\\data\\2026\\billing_2026_02.db',
+   'DATA'),
+  ('projects\\ห-d64f05\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\ห-d64f05\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\ห-d64f05\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\ห-d64f05\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\ห-d64f05\\users.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\ห-d64f05\\users.json',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\ConfigDevice.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\ConfigDevice.json',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\Project.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\Project.json',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\alert\\alert_logs.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\alert\\alert_logs.json',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\alert\\device_status.json',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\alert\\device_status.json',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\data\\2025_12.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\data\\2025_12.xlsx',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_01.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_01.db',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_02.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_02.db',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_03.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\data\\2026\\billing_2026_03.db',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\data\\2026_01.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\data\\2026_01.xlsx',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\data\\2026_01_readable.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\data\\2026_01_readable.xlsx',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\data\\billing.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\data\\billing.db',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\data\\energy_state.db',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\data\\energy_state.db',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\templates report\\billing_summary.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\billing_summary.xlsx',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\templates report\\converter_group.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\converter_group.xlsx',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\templates report\\daily_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\daily_all.xlsx',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\templates report\\device_single.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\device_single.xlsx',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\templates report\\monthly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\monthly_all.xlsx',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\templates report\\usage_report.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\usage_report.xlsx',
+   'DATA'),
+  ('projects\\โรงพยาบาล-b7f5ce\\templates report\\yearly_all.xlsx',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\projects\\โรงพยาบาล-b7f5ce\\templates '
+   'report\\yearly_all.xlsx',
+   'DATA'),
+  ('resources\\CEM-C6.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\CEM-C6.png',
+   'DATA'),
+  ('resources\\CVM-C10.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\CVM-C10.png',
+   'DATA'),
+  ('resources\\CVM-C11.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\CVM-C11.png',
+   'DATA'),
+  ('resources\\CVM-C4.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\CVM-C4.png',
+   'DATA'),
+  ('resources\\CVMA1000-100.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\CVMA1000-100.png',
+   'DATA'),
+  ('resources\\CVMA1500-100.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\CVMA1500-100.png',
+   'DATA'),
+  ('resources\\CVMB-100.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\CVMB-100.png',
+   'DATA'),
+  ('resources\\CVMB100-100.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\CVMB100-100.png',
+   'DATA'),
+  ('resources\\CVMC5-100.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\CVMC5-100.png',
+   'DATA'),
+  ('resources\\DIRIS A-20.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\DIRIS A-20.png',
+   'DATA'),
+  ('resources\\DIRIS A-30.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\DIRIS A-30.png',
+   'DATA'),
+  ('resources\\DIRIS A-40.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\DIRIS A-40.png',
+   'DATA'),
+  ('resources\\devices\\circutor\\CEM-C6.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\circutor\\CEM-C6.png',
+   'DATA'),
+  ('resources\\devices\\circutor\\CVM-C10.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\circutor\\CVM-C10.png',
+   'DATA'),
+  ('resources\\devices\\circutor\\CVM-C11.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\circutor\\CVM-C11.png',
+   'DATA'),
+  ('resources\\devices\\circutor\\CVM-C4.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\circutor\\CVM-C4.png',
+   'DATA'),
+  ('resources\\devices\\circutor\\CVMA1000-100.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\circutor\\CVMA1000-100.png',
+   'DATA'),
+  ('resources\\devices\\circutor\\CVMA1500-100.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\circutor\\CVMA1500-100.png',
+   'DATA'),
+  ('resources\\devices\\circutor\\CVMB-100.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\circutor\\CVMB-100.png',
+   'DATA'),
+  ('resources\\devices\\circutor\\CVMB100-100.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\circutor\\CVMB100-100.png',
+   'DATA'),
+  ('resources\\devices\\circutor\\CVMC5-100.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\circutor\\CVMC5-100.png',
+   'DATA'),
+  ('resources\\devices\\socomec\\DIRIS A-20.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\socomec\\DIRIS '
+   'A-20.png',
+   'DATA'),
+  ('resources\\devices\\socomec\\DIRIS A-30.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\socomec\\DIRIS '
+   'A-30.png',
+   'DATA'),
+  ('resources\\devices\\socomec\\DIRIS A-40.png',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\app\\resources\\devices\\socomec\\DIRIS '
+   'A-40.png',
+   'DATA'),
+  ('cryptography-46.0.2.dist-info\\licenses\\LICENSE.BSD',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\cryptography-46.0.2.dist-info\\licenses\\LICENSE.BSD',
+   'DATA'),
+  ('cryptography-46.0.2.dist-info\\licenses\\LICENSE.APACHE',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\cryptography-46.0.2.dist-info\\licenses\\LICENSE.APACHE',
+   'DATA'),
+  ('cryptography-46.0.2.dist-info\\INSTALLER',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\cryptography-46.0.2.dist-info\\INSTALLER',
+   'DATA'),
+  ('cryptography-46.0.2.dist-info\\WHEEL',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\cryptography-46.0.2.dist-info\\WHEEL',
+   'DATA'),
+  ('cryptography-46.0.2.dist-info\\RECORD',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\cryptography-46.0.2.dist-info\\RECORD',
+   'DATA'),
+  ('cryptography-46.0.2.dist-info\\licenses\\LICENSE',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\cryptography-46.0.2.dist-info\\licenses\\LICENSE',
+   'DATA'),
+  ('cryptography-46.0.2.dist-info\\METADATA',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\cryptography-46.0.2.dist-info\\METADATA',
+   'DATA'),
+  ('importlib_metadata-8.6.1.dist-info\\top_level.txt',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\importlib_metadata-8.6.1.dist-info\\top_level.txt',
+   'DATA'),
+  ('importlib_metadata-8.6.1.dist-info\\RECORD',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\importlib_metadata-8.6.1.dist-info\\RECORD',
+   'DATA'),
+  ('importlib_metadata-8.6.1.dist-info\\WHEEL',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\importlib_metadata-8.6.1.dist-info\\WHEEL',
+   'DATA'),
+  ('importlib_metadata-8.6.1.dist-info\\INSTALLER',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\importlib_metadata-8.6.1.dist-info\\INSTALLER',
+   'DATA'),
+  ('importlib_metadata-8.6.1.dist-info\\LICENSE',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\importlib_metadata-8.6.1.dist-info\\LICENSE',
+   'DATA'),
+  ('importlib_metadata-8.6.1.dist-info\\METADATA',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\importlib_metadata-8.6.1.dist-info\\METADATA',
+   'DATA'),
+  ('wheel-0.45.1.dist-info\\LICENSE.txt',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\wheel-0.45.1.dist-info\\LICENSE.txt',
+   'DATA'),
+  ('attrs-25.4.0.dist-info\\WHEEL',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\attrs-25.4.0.dist-info\\WHEEL',
+   'DATA'),
+  ('wheel-0.45.1.dist-info\\WHEEL',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\wheel-0.45.1.dist-info\\WHEEL',
+   'DATA'),
+  ('MarkupSafe-3.0.2.dist-info\\METADATA',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\MarkupSafe-3.0.2.dist-info\\METADATA',
+   'DATA'),
+  ('attrs-25.4.0.dist-info\\licenses\\LICENSE',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\attrs-25.4.0.dist-info\\licenses\\LICENSE',
+   'DATA'),
+  ('setuptools-58.1.0.dist-info\\entry_points.txt',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\site-packages\\setuptools-58.1.0.dist-info\\entry_points.txt',
+   'DATA'),
+  ('setuptools-58.1.0.dist-info\\INSTALLER',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\site-packages\\setuptools-58.1.0.dist-info\\INSTALLER',
+   'DATA'),
+  ('websockets-15.0.1.dist-info\\WHEEL',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\websockets-15.0.1.dist-info\\WHEEL',
+   'DATA'),
+  ('attrs-25.4.0.dist-info\\INSTALLER',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\attrs-25.4.0.dist-info\\INSTALLER',
+   'DATA'),
+  ('setuptools-58.1.0.dist-info\\LICENSE',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\site-packages\\setuptools-58.1.0.dist-info\\LICENSE',
+   'DATA'),
+  ('MarkupSafe-3.0.2.dist-info\\INSTALLER',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\MarkupSafe-3.0.2.dist-info\\INSTALLER',
+   'DATA'),
+  ('websockets-15.0.1.dist-info\\LICENSE',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\websockets-15.0.1.dist-info\\LICENSE',
+   'DATA'),
+  ('MarkupSafe-3.0.2.dist-info\\WHEEL',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\MarkupSafe-3.0.2.dist-info\\WHEEL',
+   'DATA'),
+  ('websockets-15.0.1.dist-info\\entry_points.txt',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\websockets-15.0.1.dist-info\\entry_points.txt',
+   'DATA'),
+  ('websockets-15.0.1.dist-info\\top_level.txt',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\websockets-15.0.1.dist-info\\top_level.txt',
+   'DATA'),
+  ('setuptools-58.1.0.dist-info\\RECORD',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\site-packages\\setuptools-58.1.0.dist-info\\RECORD',
+   'DATA'),
+  ('wheel-0.45.1.dist-info\\entry_points.txt',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\wheel-0.45.1.dist-info\\entry_points.txt',
+   'DATA'),
+  ('websockets-15.0.1.dist-info\\RECORD',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\websockets-15.0.1.dist-info\\RECORD',
+   'DATA'),
+  ('MarkupSafe-3.0.2.dist-info\\RECORD',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\MarkupSafe-3.0.2.dist-info\\RECORD',
+   'DATA'),
+  ('setuptools-58.1.0.dist-info\\top_level.txt',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\site-packages\\setuptools-58.1.0.dist-info\\top_level.txt',
+   'DATA'),
+  ('MarkupSafe-3.0.2.dist-info\\top_level.txt',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\MarkupSafe-3.0.2.dist-info\\top_level.txt',
+   'DATA'),
+  ('attrs-25.4.0.dist-info\\METADATA',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\attrs-25.4.0.dist-info\\METADATA',
+   'DATA'),
+  ('setuptools-58.1.0.dist-info\\METADATA',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\site-packages\\setuptools-58.1.0.dist-info\\METADATA',
+   'DATA'),
+  ('wheel-0.45.1.dist-info\\INSTALLER',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\wheel-0.45.1.dist-info\\INSTALLER',
+   'DATA'),
+  ('setuptools-58.1.0.dist-info\\WHEEL',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\site-packages\\setuptools-58.1.0.dist-info\\WHEEL',
+   'DATA'),
+  ('attrs-25.4.0.dist-info\\RECORD',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\attrs-25.4.0.dist-info\\RECORD',
+   'DATA'),
+  ('wheel-0.45.1.dist-info\\RECORD',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\wheel-0.45.1.dist-info\\RECORD',
+   'DATA'),
+  ('MarkupSafe-3.0.2.dist-info\\LICENSE.txt',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\MarkupSafe-3.0.2.dist-info\\LICENSE.txt',
+   'DATA'),
+  ('websockets-15.0.1.dist-info\\INSTALLER',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\websockets-15.0.1.dist-info\\INSTALLER',
+   'DATA'),
+  ('websockets-15.0.1.dist-info\\METADATA',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\websockets-15.0.1.dist-info\\METADATA',
+   'DATA'),
+  ('wheel-0.45.1.dist-info\\METADATA',
+   'C:\\Users\\promb\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\wheel-0.45.1.dist-info\\METADATA',
+   'DATA'),
+  ('setuptools-58.1.0.dist-info\\REQUESTED',
+   'C:\\Program '
+   'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\site-packages\\setuptools-58.1.0.dist-info\\REQUESTED',
+   'DATA'),
+  ('base_library.zip',
+   'C:\\Users\\promb\\Desktop\\energylink3 - '
+   'mobilapp\\energylink-server\\build\\EnergyLinkServer\\base_library.zip',
+   'DATA')],
+ 'python39.dll',
+ False,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)

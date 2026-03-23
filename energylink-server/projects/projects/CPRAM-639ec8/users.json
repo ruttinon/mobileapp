@@ -1,0 +1,9 @@
+{
+  "user": {
+    "username": "user",
+    "display_name": "user",
+    "role": "user",
+    "salt": "0c8acaa17bed1446",
+    "password_hash": "93f462af164ab9148f2dbc9a0b87df570b539ecc9ce117edbda0de4606915d1a"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "2104dd71aa0a45b79abd8f91b44d30bd": "user",
+  "2317651bc4fc45898f04bf180f65926a": "user",
+  "17989a9ef4524da18c87f1e53d09180d": "user",
+  "5afd699601fb462e8e898b221537a83c": "admin",
+  "01331e5fa04745a29d151282abf5ef6a": "admin",
+  "6bbe1841c9d64b83918939a5c5f56605": "user",
+  "63af9f14faf64392bbb6e8a658779fa4": "user",
+  "edcc96b40ea94df698a69a93ed2b2962": "admin",
+  "335bdaf9f03c4f1f98d524df9e8153c4": "admin",
+  "486910c1cc7d4192a1ddc3020a6ec3e2": "admin",
+  "e06a3b0ff840458ea93854c6d23e8219": "admin",
+  "957768d06b024f1db852c9b1cd135dc6": "admin",
+  "9fb3576c413947298b5f3c4c6e48316a": "admin",
+  "d225391891a6483e9daed14d4069c01a": "admin",
+  "d353b5bbe727446b8acddfa07324363c": "admin",
+  "358ee9b3c43341969d3a1b1c6924f783": "admin",
+  "fe451e726ea949249fe099cba354cdaf": "user",
+  "6c2404f1eddb42859ddb24fe1c03f1a7": "user",
+  "800a07e012074c9da281beae21914efe": "user",
+  "9f162b2f494d4e2e93d16e47103fe003": "user",
+  "4390e249208a42ca96eda7bf9937f9fd": "user",
+  "d40ba9e923514e98ad4c56d29d1d379a": "admin",
+  "7e19139e998e47308be5358869bd84aa": "admin",
+  "75bd9f5700b34b92ba39324232eea29f": "user",
+  "a1e2b66240ac46d3ad5a63ace47228c1": "admin",
+  "e0a2b8f14b6d484e96d190c5e5d70387": "admin",
+  "9927a8f269194b4194b5d29c830092e9": "admin",
+  "7048b4a21eb64728b014df5f131ed3ed": "admin",
+  "82028332a8584f2f91e249bea1474c03": "admin",
+  "267ab3971bd6403ab6f71e907474f1d9": "admin",
+  "644e3b89242b471986476a1b635936af": {
+    "username": "admin",
+    "role": "admin",
+    "project_id": null
+  },
+  "d941224fc1ab46bba2363f84d20601df": {
+    "username": "admin",
+    "role": "admin",
+    "project_id": null
+  },
+  "64c66731f71e4f91b9d83e3a4a14a4a6": {
+    "username": "admin",
+    "role": "admin",
+    "project_id": null
+  },
+  "f6e3a9815e4240af848cac9862877f35": {
+    "username": "admin",
+    "role": "admin",
+    "project_id": null
+  }
+}

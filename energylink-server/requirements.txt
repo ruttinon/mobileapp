@@ -1,0 +1,32 @@
+# EnergyLink Server – Python Dependencies
+# Install: pip install -r requirements.txt
+# Offline:  pip install --no-index --find-links=../vendor_wheels -r requirements.txt
+
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+
+# Auth / Security
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Data / Database
+pydantic
+sqlalchemy
+
+# Integrations
+paho-mqtt
+requests
+qrcode[pil]
+openpyxl
+pandas
+jinja2
+schedule
+
+# LINE Bot
+line-bot-sdk
+
+# Payment
+omise

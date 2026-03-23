@@ -1,0 +1,41 @@
+import React from 'react'
+import ReactDOM from 'react-dom/client'
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import App from './mobile/App.jsx'
+import LoginPage from './LoginPage.jsx'
+import { AppProvider } from './context/AppContext'
+import { ControlProvider } from './context/ControlContext'
+import { DialogProvider } from './context/DialogContext'
+import './index.css'
+
+// User-facing styles
+import './styles/user/dashboard/base-module.css'
+import './styles/user/dashboard/energy-module.css'
+import './styles/user/dashboard/overview-module.css'
+import './styles/user/dashboard/power-module.css'
+import './styles/user/dashboard/quality-module.css'
+import './styles/user/dashboard/responsive-fixes.css'
+import './styles/user/dashboard/summary-module.css'
+import './styles/user/dashboard/ui-module.css'
+import './styles/user/consumption/consumption.css'
+import './styles/user/traebds/trend.css'
+import './styles/user/photoview/photoview_user.css'
+import './styles/user/alarms/User Alert.css'
+
+ReactDOM.createRoot(document.getElementById('root')).render(
+    <React.StrictMode>
+        <BrowserRouter>
+            <AppProvider>
+                <ControlProvider>
+                    <DialogProvider>
+                        <Routes>
+                            <Route path="/login" element={<LoginPage />} />
+                            <Route path="/app/*" element={<App />} />
+                            <Route path="/" element={<Navigate to="/login" replace />} />
+                        </Routes>
+                    </DialogProvider>
+                </ControlProvider>
+            </AppProvider>
+        </BrowserRouter>
+    </React.StrictMode>,
+)

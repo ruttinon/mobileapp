@@ -1,0 +1,229 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    /* Premium White Gold Theme Colors */
+    --premium-gold: #D4AF37;       /* Classic Metallic Gold */
+    --premium-gold-light: #F3E5AB; /* Champagne / Vanilla */
+    --premium-gold-dark: #AA8C2C;  /* Antique Gold */
+    --premium-text: #1F2937;       /* Dark Gray for readability */
+    --premium-text-light: #64748B; /* Slate Gray */
+    --premium-bg: #FAFAFA;         /* Off-White Background */
+    --premium-card: rgba(255, 255, 255, 0.85); /* Frosted White */
+    --glass-panel: rgba(255, 255, 255, 0.85);
+    --glass-border: rgba(212, 175, 55, 0.25);
+    
+    /* Legacy Neon Variables mapped to Gold Theme for compatibility */
+    --neon-cyan: #D4AF37;    /* Gold */
+    --neon-blue: #C5A028;    /* Darker Gold */
+    --neon-amber: #AA8C2C;   /* Antique Gold */
+    --neon-purple: #E5C15D;  /* Lighter Gold */
+    
+    /* Backgrounds */
+    --bg-deep: #FAFAFA;
+    --bg-glass: rgba(255, 255, 255, 0.7);
+    
+    /* Status */
+    --status-online: #10B981;  /* Emerald Green */
+    --status-offline: #EF4444; /* Red */
+    --status-warning: #F59E0B; /* Amber */
+}
+
+@layer base {
+    body {
+        @apply text-slate-800 font-inter min-h-screen selection:bg-yellow-200 selection:text-yellow-900;
+        background-color: var(--premium-bg);
+        /* Subtle grid pattern handled in components or layout */
+    }
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-sora tracking-tight text-slate-900;
+    }
+    .numeric, .num, .font-numeric {
+        @apply font-dmm;
+    }
+}
+
+@layer utilities {
+    .animate-spin-slow {
+        animation: spin 3s linear infinite;
+    }
+    .animate-pulse-fast {
+        animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    .animate-scan {
+        animation: scan 2s linear infinite;
+    }
+    .animate-float {
+        animation: float 6s ease-in-out infinite;
+    }
+    
+    /* Premium Gold Glows */
+    .text-glow-cyan {
+        text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+    }
+    .text-glow-amber {
+        text-shadow: 0 0 10px rgba(170, 140, 44, 0.3);
+    }
+    
+    .glass-panel {
+        @apply bg-white/70 backdrop-blur-xl border border-yellow-500/20 shadow-lg shadow-yellow-500/5;
+    }
+
+    .glass-card {
+        @apply bg-white/80 backdrop-blur-xl border border-yellow-500/20 rounded-2xl shadow-xl shadow-yellow-900/5;
+    }
+
+    .text-glow-green {
+        text-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+    }
+    
+    .text-shadow-glow {
+        text-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+    }
+
+    .animate-pulse-slow {
+        animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+    
+    /* Premium Gradients */
+    .bg-gradient-gold {
+        background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #AA8C2C 100%);
+    }
+    .text-gradient-gold {
+        background: linear-gradient(135deg, #B8860B 0%, #D4AF37 50%, #8B6914 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .page-max {
+        @apply w-full max-w-[1200px] mx-auto;
+    }
+}
+
+@keyframes scan {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(100%); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f8fafc; /* slate-50 */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1; /* slate-300 */
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8; /* slate-400 */
+}
+
+/* Mobile: Hide scrollbars but keep scrolling */
+@media (max-width: 640px) {
+    .custom-scrollbar {
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none; /* Firefox */
+        -ms-overflow-style: none; /* IE 10+ */
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+        display: none; /* Chrome/Safari */
+        width: 0;
+        height: 0;
+    }
+}
+
+/* Utility to hide scrollbar always */
+.scrollbar-hide {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* Fabric JS / Canvas Overrides */
+.canvas-container {
+    @apply !rounded-xl overflow-hidden border border-white/5;
+}
+
+/* Chart Tooltip Customization */
+.chartjs-tooltip {
+    @apply bg-white/95 backdrop-blur-md border rounded-lg shadow-xl p-2 text-xs !important;
+    border-color: rgba(212, 175, 55, 0.25);
+    color: var(--premium-text);
+}
+
+/* =============================================
+   DESKTOP RESPONSIVE — TABLET (1200px–1500px)
+   Desktop UI renders above 1200px.
+   iPad Pro 12.9" landscape: 1366px
+   Surface Pro landscape: 1368px
+   ============================================= */
+
+/* Large tablet / small desktop: tighten spacing */
+@media (min-width: 1200px) and (max-width: 1440px) {
+    /* Reduce sidebar width when there is less space */
+    .desktop-sidebar-expanded {
+        width: 220px !important;
+    }
+
+    /* Tighten main content padding */
+    .desktop-main-content {
+        padding: 1rem 1.25rem;
+    }
+
+    /* Reduce chart heights slightly */
+    .chart-container {
+        height: 260px;
+    }
+
+    /* Compress KPI card padding */
+    .kpi-card {
+        padding: 12px 14px;
+    }
+}
+
+/* Full HD and above: allow wider content */
+@media (min-width: 1920px) {
+    .desktop-main-content {
+        padding: 2rem 3rem;
+    }
+}
+
+/* =============================================
+   MOBILE / TABLET (<=1200px) — mobile app renders
+   These rules just ensure graceful degradation.
+   ============================================= */
+@media (max-width: 1200px) {
+    /* Ensure proper box sizing */
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+
+    /* Prevent horizontal overflow on small screens */
+    body {
+        overflow-x: hidden;
+    }
+}
+
+/* Touch / tablet: improve touch targets */
+@media (hover: none) and (pointer: coarse) {
+    button, select, a {
+        min-height: 44px;
+    }
+    select {
+        font-size: 16px; /* Prevent iOS zoom on focus */
+    }
+}

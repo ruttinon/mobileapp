@@ -1,0 +1,9 @@
+{
+  "admin": {
+    "username": "admin",
+    "role": "admin",
+    "display_name": "System Administrator",
+    "salt": "a1b2c3d4e5f6a7b8",
+    "password_hash": "c7a3a3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3e3"
+  }
+}
