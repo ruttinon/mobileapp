@@ -45,12 +45,21 @@ const PANELS = {
     service:     MobileServiceCenter,
 };
 
-const PowerStudioPlaceholder = () => (
-    <div className="flex flex-col items-center justify-center h-full gap-3 text-slate-400 font-rajdhani">
-        <div className="text-[13px] font-bold uppercase tracking-widest">Power Studio</div>
-        <div className="text-xs text-slate-400">ไม่พร้อมใช้งานบนมือถือ</div>
-    </div>
-);
+function PowerStudio() {
+    const { setActivePanel } = useApp();
+    return (
+        <section className="fixed inset-0 flex flex-col bg-slate-950 text-white" style={{ zIndex: 80 }}>
+            <div className="flex items-center justify-between px-3 text-xs" style={{paddingTop:'env(safe-area-inset-top)'}}>
+                <button className="p-3" onClick={() => setActivePanel('dashboard')}>← Home</button>
+                <span>Power Studio · 3D</span>
+                <button className="p-3" onClick={() => setActivePanel('monitor')}>Monitor →</button>
+            </div>
+            <iframe title="EnergyLink Power Lab" allowFullScreen
+                className="w-full flex-1 min-h-0 border-0"
+                src={import.meta.env.BASE_URL + 'power-lab.html'} />
+        </section>
+    );
+}
 
 const App = () => {
     const { activePanel, isAdminMode, setActivePanel, user } = useApp();
@@ -63,12 +72,12 @@ const App = () => {
         return <MobileAdminDashboard />;
     }
 
+    if (activePanel === 'powerstudio') return <PowerStudio />;
+
     // Resolve active component for normal user
     const PanelComponent = activePanel === 'menu'
         ? () => <MobileMenu onNavigate={setActivePanel} />
-        : activePanel === 'powerstudio'
-            ? PowerStudioPlaceholder
-            : PANELS[activePanel] || MobileDashboard;
+        : PANELS[activePanel] || MobileDashboard;
 
     return (
         <MobileLayout>

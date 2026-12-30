@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useApp } from '../../../context/AppContext';
+import { useWow } from '../../wow/wow';
 import BottomNav from './BottomNav';
 import { Bell, User, Zap, X, CheckCheck } from 'lucide-react';
 import api from 'services/api';
@@ -15,11 +16,13 @@ const PANEL_TITLES = {
 const HIDE_HEADER_PANELS = new Set([
     'dashboard', 'monitor', 'billing', 'trends', 'alarms', 
     'consumption', 'costanalysis', 'support', 'profile', 
-    'payment', 'service'
+    'payment', 'service', 'powerstudio'
 ]);
 
 const MobileLayout = ({ children }) => {
     const { activePanel, setActivePanel, selectedProject, t } = useApp();
+    const mainRef = React.useRef(null);
+    useWow(mainRef, activePanel);
     const [showNoti, setShowNoti] = useState(false);
     const [activeAlerts, setActiveAlerts] = useState([]);
     const [notifications, setNotifications] = useState([]);
@@ -36,9 +39,14 @@ const MobileLayout = ({ children }) => {
     const loadActiveAlerts = async () => {
         if (!selectedProject) return;
         setLoadingAlerts(true);
-        const res = await api.alerts.getActive(selectedProject);
-        setActiveAlerts((res && res.data) || []);
-        setLoadingAlerts(false);
+        try {
+            const res = await api.alerts.getActive(selectedProject);
+            setActiveAlerts(res.data);
+        } catch {
+            setActiveAlerts([]);
+        } finally {
+            setLoadingAlerts(false);
+        }
     };
 
     useEffect(() => {
@@ -136,8 +144,8 @@ const MobileLayout = ({ children }) => {
             )}
 
             {/* MAIN — children own their overflow */}
-            <main className="relative z-10 flex-1 min-h-0 overflow-hidden flex flex-col">
-                {children}
+            <main ref={mainRef} data-panel={activePanel} className="wowMobile relative z-10 flex-1 min-h-0 overflow-hidden flex flex-col">
+                <React.Fragment key={activePanel}>{children}</React.Fragment>
             </main>
 
             {/* NOTIFICATION DRAWER */}
@@ -159,9 +167,9 @@ const MobileLayout = ({ children }) => {
                                 </div>
                             </div>
                             <div className="flex items-center gap-1.5">
-                                <button onClick={handleMarkAllRead} className="flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[10px] font-black text-amber-700 bg-amber-50 border border-amber-100 active:scale-95">
+                                {api.notifications.markAllRead && <button onClick={handleMarkAllRead} className="flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-[10px] font-black text-amber-700 bg-amber-50 border border-amber-100 active:scale-95">
                                     <CheckCheck size={11} /> All read
-                                </button>
+                                </button>}
                                 <button onClick={() => setShowNoti(false)} className="w-8 h-8 rounded-xl bg-slate-100 flex items-center justify-center active:scale-95">
                                     <X size={14} className="text-slate-500" />
                                 </button>

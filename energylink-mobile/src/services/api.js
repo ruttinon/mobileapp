@@ -126,3 +126,33 @@ export const profile = {
 
 // ==================== getServerUrl (for debugging) ====================
 export const getServerUrl = () => SERVER_URL
+// React panels use a session token, independently of the JWT client above.
+import { authFetch } from './authFetch'
+export const getApiBase = () => SERVER_URL.replace(/\/+$/, '') + '/api'
+async function get(path) {
+    const response = await authFetch(getApiBase() + path)
+    if (!response.ok) throw new Error('HTTP ' + response.status)
+    return response.json()
+}
+const projectQuery = id => '?project_id=' + encodeURIComponent(id)
+export const api = {
+    get,
+    projects, readings, profile,
+    alerts: {
+        ...alerts,
+        async getActive(id) {
+            const result = await get('/alert/list' + projectQuery(id))
+            const items = Array.isArray(result) ? result : result.data || result.items || result.alerts
+            if (!Array.isArray(items)) throw new Error('Unexpected alert format')
+            return {data: items.filter(item => item.active !== false && !item.resolved)}
+        },
+    },
+    billing: {
+        getConfig: id => get('/billing/config' + projectQuery(id)),
+        getPayments: id => get('/billing/payments' + projectQuery(id)),
+    },
+    notifications: {
+        list: id => get('/notifications' + projectQuery(id)),
+    },
+}
+export default api

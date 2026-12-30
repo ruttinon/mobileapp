@@ -152,10 +152,14 @@ const MobileDashboard = () => {
             <div className="flex-1 min-h-0 overflow-y-auto" style={{ scrollbarWidth: 'none' }}>
                 <div className="px-4 pt-4 pb-32 space-y-3">
 
+                    <button type="button" className="wHero" onClick={() => setActivePanel('powerstudio')}>
+                        <span><strong>Power Studio · 3D</strong><small>ห้องไฟฟ้าเสมือน · SIMULATION</small></span>
+                        <b aria-hidden="true">↗</b>
+                    </button>
                     {/* ── STAT PILLS ── */}
                     <div className="grid grid-cols-2 gap-3">
                         {/* Devices */}
-                        <div style={baseCard}>
+                        <div className="referenceCard" style={baseCard}>
                             <GoldLine />
                             <div className="p-4">
                                 <p className="text-[8px] font-bold uppercase tracking-[0.22em] mb-2"
@@ -185,7 +189,7 @@ const MobileDashboard = () => {
                         </div>
 
                         {/* Power */}
-                        <div style={baseCard}>
+                        <div className="referenceCard" style={baseCard}>
                             <div style={{
                                 height: 2,
                                 background: 'linear-gradient(90deg, transparent, rgba(251,191,36,0.5), transparent)',
@@ -211,7 +215,7 @@ const MobileDashboard = () => {
                     </div>
 
                     {/* ── ENERGY HERO ── */}
-                    <div style={baseCard}>
+                    <div className="referenceCard" style={baseCard}>
                         <GoldLine />
                         {/* bg glow */}
                         <div className="absolute pointer-events-none" style={{
@@ -310,7 +314,7 @@ const MobileDashboard = () => {
                     </div>
 
                     {/* ── BILLING ── */}
-                    <div style={baseCard}>
+                    <div className="referenceCard" style={baseCard}>
                         <div style={{
                             height: 2,
                             background: pendingInvoice
@@ -374,7 +378,7 @@ const MobileDashboard = () => {
                     </div>
 
                     {/* ── LOAD CHART ── */}
-                    <div style={baseCard}>
+                    <div className="referenceCard trendPlot" style={baseCard}>
                         <GoldLine />
                         <div className="px-4 pt-3.5 pb-1 flex items-center justify-between">
                             <div>

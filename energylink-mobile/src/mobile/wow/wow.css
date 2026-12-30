@@ -1,0 +1,36 @@
+@keyframes wIn{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+@keyframes wShine{0%,70%{background-position:220% 0}100%{background-position:-120% 0}}
+@keyframes wDraw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.wowMobile button{ -webkit-tap-highlight-color:transparent;transition:scale .15s,filter .2s }
+.wowMobile button:active{scale:.97}
+.wowMobile button:focus-visible{outline:2px solid #ad7d00;outline-offset:2px}
+.wowMobile :is(.referenceCard,.wRow,.wowMeter){
+    background:linear-gradient(145deg,#fff,#fffaea);
+    border:1px solid #eedda0;border-radius:18px;
+    box-shadow:0 10px 24px -16px #9a700066;
+}
+.wowMobile .wRow{border-left:4px solid #d9a400}
+.wowMobile .wHero{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    text-align:left;width:100%;padding:16px 18px;color:#fff6d6;
+    background:radial-gradient(85% 140% at 90% 0,#d9a40088,transparent 70%),linear-gradient(145deg,#17160e,#493406);
+    border:1px solid #c99922;border-radius:20px;box-shadow:0 12px 22px -16px #6b4c05;
+}
+.wHero strong,.wowReading small{display:block}
+.wHero small{font-size:11px;color:#ffe39e}
+.wHero b{font-size:23px}
+.wowMeter{padding:16px;color:#322609;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wowMeter header,.wowReading{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0}
+.wowMeter header span{color:#825611;font-size:11px}
+.wowMeter [data-status=online]{color:#056248}
+.wowMeter button{padding:10px 0;color:#785300;font-weight:600}
+.wowReading{border-top:1px solid #e9dfc4;font-size:13px}
+.wowReading small{color:#736849}
+.wowReading b{text-align:right}
+@media(prefers-reduced-motion:no-preference){
+    .wowMobile:not([data-panel=powerstudio])>*,.wowMobile :is(.wHero,.wRow,.wowMeter,.referenceCard),.wowLogin .max-w-md{animation:wIn .4s cubic-bezier(.2,.8,.2,1) backwards}
+    .wowMobile :is(.wRow,.referenceCard,.wowMeter):nth-child(2){animation-delay:.055s}
+    .wowMobile :is(.wRow,.referenceCard,.wowMeter):nth-child(n+3){animation-delay:.11s}
+    .wowMobile .trendPlot{animation:wDraw .9s ease backwards}
+    .wowLogin button[data-wow-login]{background-image:linear-gradient(110deg,#bd8a07 35%,#f5cd62 50%,#ad7400 65%);background-size:220% 100%;animation:wShine 5s linear infinite}
+}

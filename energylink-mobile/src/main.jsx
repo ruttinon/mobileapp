@@ -1,6 +1,6 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import App from './mobile/App.jsx'
 import LoginPage from './LoginPage.jsx'
 import { AppProvider } from './context/AppContext'
@@ -22,10 +22,16 @@ import './styles/user/traebds/trend.css'
 import './styles/user/photoview/photoview_user.css'
 import './styles/user/alarms/User Alert.css'
 
+// Recreate the project context on entry so polling starts after login.
+function SessionProvider({ children }) {
+    const { pathname } = useLocation()
+    return <AppProvider key={pathname.startsWith('/app') ? 'session' : 'public'}>{children}</AppProvider>
+}
+
 ReactDOM.createRoot(document.getElementById('root')).render(
     <React.StrictMode>
-        <BrowserRouter>
-            <AppProvider>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
+            <SessionProvider>
                 <ControlProvider>
                     <DialogProvider>
                         <Routes>
@@ -35,7 +41,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
                         </Routes>
                     </DialogProvider>
                 </ControlProvider>
-            </AppProvider>
+            </SessionProvider>
         </BrowserRouter>
     </React.StrictMode>,
 )

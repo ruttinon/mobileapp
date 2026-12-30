@@ -104,11 +104,11 @@ const EnergyLinkLogin = () => {
   };
 
   return (
-    <div className="w-full min-h-screen relative overflow-hidden flex items-center justify-center bg-transparent">
+    <div className="wowLogin w-full min-h-screen relative overflow-hidden flex items-center justify-center bg-transparent">
       {/* Background with Overlay */}
       <div 
         className="absolute inset-0 bg-cover bg-center z-0 transition-all duration-1000"
-        style={{ backgroundImage: `url('/image/bg-en.png')` }}
+        style={{ backgroundImage: `url('${import.meta.env.BASE_URL}image/bg-en.png')` }}
       />
       <div className="absolute inset-0 bg-gradient-to-t from-yellow-900/10 via-transparent to-transparent z-0" />
 
@@ -120,7 +120,7 @@ const EnergyLinkLogin = () => {
           <div className="w-32 h-32 md:w-48 md:h-48 mx-auto mb-4 md:mb-6 relative group cursor-pointer">
             <div className="absolute inset-0 bg-yellow-500/30 rounded-full blur-2xl animate-pulse group-hover:bg-yellow-500/50 transition-all duration-500" />
             <div className="relative w-full h-full drop-shadow-2xl hover:scale-105 transition-transform duration-500">
-               <img src="/image/EnergyLink2.png" alt="EnergyLink Logo" className="w-full h-full object-contain" />
+               <img src={import.meta.env.BASE_URL + 'image/EnergyLink2.png'} alt="EnergyLink Logo" className="w-full h-full object-contain" />
             </div>
           </div>
           <h1 className="text-3xl md:text-4xl font-bold text-slate-800 tracking-wider font-orbitron bg-gradient-to-r from-slate-800 to-slate-600 bg-clip-text text-transparent">ENERGY LINK</h1>
@@ -190,7 +190,7 @@ const EnergyLinkLogin = () => {
           )}
 
           <button
-            onClick={doLogin}
+            type="button" data-wow-login onClick={doLogin}
             disabled={isLoading}
             className="w-full bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-400 hover:to-yellow-500 text-white font-bold py-4 rounded-xl transition-all transform active:scale-[0.98] shadow-xl shadow-yellow-500/30 disabled:opacity-50 disabled:cursor-not-allowed group relative overflow-hidden mb-6"
           >

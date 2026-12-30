@@ -1,13 +1,7 @@
 import React, { useState } from 'react';
 import { useApp } from '../../../context/AppContext';
 import { Search, Server, SlidersHorizontal, Layers, BarChart3, Radio } from 'lucide-react';
-import EnterpriseMonitor from '../../../components/Monitor/Enterprise/EnterpriseMonitor';
-import SummaryModule from '../../../components/Monitor/DetailedView/SummaryModule';
-import OverviewModule from '../../../components/Monitor/DetailedView/OverviewModule';
-import PowerModule from '../../../components/Monitor/DetailedView/PowerModule';
-import EnergyModule from '../../../components/Monitor/DetailedView/EnergyModule';
-import QualityModule from '../../../components/Monitor/DetailedView/QualityModule';
-import UIModule from '../../../components/Monitor/DetailedView/UIModule';
+import MeterReadings from './MeterReadings';
 
 /* ─── Design tokens (Premium White & Gold) ─── */
 const G   = '#D4AF37';
@@ -238,18 +232,13 @@ const MobileMonitor = () => {
             {/* ══════════ SCROLLABLE CONTENT ══════════ */}
             <div className="flex-1 min-h-0 overflow-y-auto" style={{ scrollbarWidth: 'none' }}>
                 <div className="px-4 pt-4 pb-32 space-y-3">
-                    {viewMode === 'detailed' ? (
-                        <>
-                            {activeTab === 'summary'  && <SummaryModule />}
-                            {activeTab === 'overview' && <OverviewModule />}
-                            {activeTab === 'power'    && <PowerModule />}
-                            {activeTab === 'energy'   && <EnergyModule />}
-                            {activeTab === 'quality'  && <QualityModule />}
-                            {activeTab === 'ui'       && <UIModule />}
-                        </>
-                    ) : (
-                        <EnterpriseMonitor />
-                    )}
+                    <MeterReadings tab={viewMode === 'detailed' ? activeTab : null}
+                        search={searchTerm} status={filterStatus}
+                        inspect={id => {
+                            setSelectedDevice(id);
+                            setActiveTab('overview');
+                            setViewMode('detailed');
+                        }} />
                 </div>
             </div>
 
